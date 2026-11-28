@@ -2055,7 +2055,7 @@ Azerbaijan,Georgia,360
 Azerbaijan,Germany,visa required
 Azerbaijan,Ghana,e-visa
 Azerbaijan,Greece,visa required
-Azerbaijan,Grenada,visa free
+Azerbaijan,Grenada,visa on arrival
 Azerbaijan,Guatemala,visa required
 Azerbaijan,Guinea,e-visa
 Azerbaijan,Guinea-Bissau,visa on arrival
@@ -2164,7 +2164,7 @@ Azerbaijan,Syria,visa on arrival
 Azerbaijan,Taiwan,visa required
 Azerbaijan,Tajikistan,90
 Azerbaijan,Tanzania,visa on arrival
-Azerbaijan,Thailand,e-visa
+Azerbaijan,Thailand,visa on arrival
 Azerbaijan,Timor-Leste,visa on arrival
 Azerbaijan,Togo,e-visa
 Azerbaijan,Tonga,visa required
@@ -3050,7 +3050,7 @@ Belarus,Georgia,360
 Belarus,Germany,visa required
 Belarus,Ghana,e-visa
 Belarus,Greece,visa required
-Belarus,Grenada,visa free
+Belarus,Grenada,visa on arrival
 Belarus,Guatemala,visa required
 Belarus,Guinea,e-visa
 Belarus,Guinea-Bissau,visa on arrival
@@ -3076,7 +3076,7 @@ Belarus,Kiribati,visa required
 Belarus,Kosovo,visa required
 Belarus,Kuwait,visa required
 Belarus,Kyrgyzstan,visa free
-Belarus,Laos,e-visa
+Belarus,Laos,30
 Belarus,Latvia,visa required
 Belarus,Lebanon,visa on arrival
 Belarus,Lesotho,visa required
@@ -3100,7 +3100,7 @@ Belarus,Micronesia,30
 Belarus,Moldova,90
 Belarus,Monaco,visa required
 Belarus,Mongolia,90
-Belarus,Montenegro,30
+Belarus,Montenegro,visa required
 Belarus,Morocco,visa required
 Belarus,Mozambique,visa on arrival
 Belarus,Myanmar,30
@@ -3159,7 +3159,7 @@ Belarus,Syria,visa on arrival
 Belarus,Taiwan,visa required
 Belarus,Tajikistan,90
 Belarus,Tanzania,visa on arrival
-Belarus,Thailand,e-visa
+Belarus,Thailand,visa on arrival
 Belarus,Timor-Leste,visa on arrival
 Belarus,Togo,e-visa
 Belarus,Tonga,visa required
@@ -4147,7 +4147,7 @@ Bolivia,Spain,visa required
 Bolivia,Sri Lanka,e-visa
 Bolivia,Saint Vincent and the Grenadines,90
 Bolivia,Sudan,visa required
-Bolivia,Suriname,visa required
+Bolivia,Suriname,e-visa
 Bolivia,Sweden,visa required
 Bolivia,Switzerland,visa required
 Bolivia,Syria,e-visa
@@ -4244,7 +4244,7 @@ Bosnia and Herzegovina,Georgia,360
 Bosnia and Herzegovina,Germany,90
 Bosnia and Herzegovina,Ghana,e-visa
 Bosnia and Herzegovina,Greece,90
-Bosnia and Herzegovina,Grenada,visa free
+Bosnia and Herzegovina,Grenada,visa on arrival
 Bosnia and Herzegovina,Guatemala,visa required
 Bosnia and Herzegovina,Guinea,e-visa
 Bosnia and Herzegovina,Guinea-Bissau,visa on arrival
@@ -4329,7 +4329,7 @@ Bosnia and Herzegovina,Saint Lucia,42
 Bosnia and Herzegovina,Samoa,visa on arrival
 Bosnia and Herzegovina,San Marino,90
 Bosnia and Herzegovina,Sao Tome and Principe,e-visa
-Bosnia and Herzegovina,Saudi Arabia,e-visa
+Bosnia and Herzegovina,Saudi Arabia,visa on arrival
 Bosnia and Herzegovina,Senegal,visa required
 Bosnia and Herzegovina,Serbia,90
 Bosnia and Herzegovina,Seychelles,90
@@ -7085,7 +7085,7 @@ China,Morocco,90
 China,Mozambique,e-visa
 China,Myanmar,visa on arrival
 China,Namibia,e-visa
-China,Nauru,visa required
+China,Nauru,visa on arrival
 China,Nepal,visa on arrival
 China,Netherlands,visa required
 China,New Zealand,visa required
@@ -10214,7 +10214,7 @@ Egypt,Georgia,e-visa
 Egypt,Germany,visa required
 Egypt,Ghana,e-visa
 Egypt,Greece,visa required
-Egypt,Grenada,visa required
+Egypt,Grenada,visa on arrival
 Egypt,Guatemala,visa required
 Egypt,Guinea,visa free
 Egypt,Guinea-Bissau,visa on arrival
@@ -14831,7 +14831,7 @@ Hong Kong,Madagascar,visa on arrival
 Hong Kong,Malawi,90
 Hong Kong,Malaysia,visa free
 Hong Kong,Maldives,visa on arrival
-Hong Kong,Mali,90
+Hong Kong,Mali,visa required
 Hong Kong,Malta,90
 Hong Kong,Marshall Islands,visa required
 Hong Kong,Mauritania,e-visa
@@ -17050,7 +17050,7 @@ Japan,Pakistan,e-visa
 Japan,Palau,visa on arrival
 Japan,Palestine,visa free
 Japan,Panama,90
-Japan,Papua New Guinea,visa on arrival
+Japan,Papua New Guinea,e-visa
 Japan,Paraguay,90
 Japan,Peru,180
 Japan,Philippines,30
@@ -17122,7 +17122,7 @@ Jordan,Argentina,visa required
 Jordan,Armenia,visa on arrival
 Jordan,Australia,e-visa
 Jordan,Austria,visa required
-Jordan,Azerbaijan,e-visa
+Jordan,Azerbaijan,90
 Jordan,Bahamas,e-visa
 Jordan,Bahrain,e-visa
 Jordan,Bangladesh,visa required
@@ -17192,7 +17192,7 @@ Jordan,Iceland,visa required
 Jordan,India,e-visa
 Jordan,Indonesia,visa on arrival
 Jordan,Iran,visa required
-Jordan,Iraq,e-visa
+Jordan,Iraq,visa on arrival
 Jordan,Ireland,visa required
 Jordan,Israel,e-visa
 Jordan,Italy,visa required
@@ -17378,7 +17378,7 @@ Kazakhstan,Georgia,360
 Kazakhstan,Germany,visa required
 Kazakhstan,Ghana,e-visa
 Kazakhstan,Greece,visa required
-Kazakhstan,Grenada,visa free
+Kazakhstan,Grenada,visa on arrival
 Kazakhstan,Guatemala,visa required
 Kazakhstan,Guinea,e-visa
 Kazakhstan,Guinea-Bissau,visa on arrival
@@ -17629,7 +17629,7 @@ Kenya,Monaco,visa required
 Kenya,Mongolia,e-visa
 Kenya,Montenegro,visa required
 Kenya,Morocco,visa required
-Kenya,Mozambique,visa on arrival
+Kenya,Mozambique,visa free
 Kenya,Myanmar,e-visa
 Kenya,Namibia,90
 Kenya,Nauru,visa required
@@ -17939,7 +17939,7 @@ Kosovo,Burundi,visa on arrival
 Kosovo,Cambodia,no admission
 Kosovo,Cameroon,e-visa
 Kosovo,Canada,visa required
-Kosovo,Cape Verde,visa on arrival
+Kosovo,Cape Verde,visa required
 Kosovo,Central African Republic,visa required
 Kosovo,Chad,e-visa
 Kosovo,Chile,e-visa
@@ -18373,7 +18373,7 @@ Kyrgyzstan,Georgia,360
 Kyrgyzstan,Germany,visa required
 Kyrgyzstan,Ghana,e-visa
 Kyrgyzstan,Greece,visa required
-Kyrgyzstan,Grenada,visa free
+Kyrgyzstan,Grenada,visa on arrival
 Kyrgyzstan,Guatemala,visa required
 Kyrgyzstan,Guinea,e-visa
 Kyrgyzstan,Guinea-Bissau,visa on arrival
@@ -20403,7 +20403,7 @@ Macao,Madagascar,visa on arrival
 Macao,Malawi,visa on arrival
 Macao,Malaysia,visa free
 Macao,Maldives,visa on arrival
-Macao,Mali,90
+Macao,Mali,visa required
 Macao,Malta,90
 Macao,Marshall Islands,visa required
 Macao,Mauritania,e-visa
@@ -21919,7 +21919,7 @@ Mauritania,Burundi,visa on arrival
 Mauritania,Cambodia,visa on arrival
 Mauritania,Cameroon,e-visa
 Mauritania,Canada,visa required
-Mauritania,Cape Verde,visa free
+Mauritania,Cape Verde,visa required
 Mauritania,Central African Republic,visa required
 Mauritania,Chad,90
 Mauritania,Chile,e-visa
@@ -21986,7 +21986,7 @@ Mauritania,Latvia,visa required
 Mauritania,Lebanon,visa on arrival
 Mauritania,Lesotho,visa required
 Mauritania,Liberia,e-visa
-Mauritania,Libya,e-visa
+Mauritania,Libya,90
 Mauritania,Liechtenstein,visa required
 Mauritania,Lithuania,visa required
 Mauritania,Luxembourg,visa required
@@ -22438,7 +22438,7 @@ Mexico,Saint Lucia,42
 Mexico,Samoa,visa on arrival
 Mexico,San Marino,90
 Mexico,Sao Tome and Principe,e-visa
-Mexico,Saudi Arabia,e-visa
+Mexico,Saudi Arabia,visa on arrival
 Mexico,Senegal,visa required
 Mexico,Serbia,90
 Mexico,Seychelles,90
@@ -22455,7 +22455,7 @@ Mexico,Spain,90
 Mexico,Sri Lanka,e-visa
 Mexico,Saint Vincent and the Grenadines,90
 Mexico,Sudan,visa required
-Mexico,Suriname,visa required
+Mexico,Suriname,e-visa
 Mexico,Sweden,90
 Mexico,Switzerland,90
 Mexico,Syria,e-visa
@@ -22751,7 +22751,7 @@ Moldova,Georgia,360
 Moldova,Germany,90
 Moldova,Ghana,e-visa
 Moldova,Greece,90
-Moldova,Grenada,visa free
+Moldova,Grenada,visa on arrival
 Moldova,Guatemala,visa required
 Moldova,Guinea,e-visa
 Moldova,Guinea-Bissau,visa on arrival
@@ -23131,7 +23131,7 @@ Mongolia,Czech Republic,visa required
 Mongolia,Denmark,visa required
 Mongolia,Djibouti,visa on arrival
 Mongolia,Dominica,21
-Mongolia,Dominican Republic,visa required
+Mongolia,Dominican Republic,90
 Mongolia,Ecuador,90
 Mongolia,Egypt,visa on arrival
 Mongolia,El Salvador,e-visa
@@ -23296,7 +23296,7 @@ Montenegro,Bahamas,e-visa
 Montenegro,Bahrain,e-visa
 Montenegro,Bangladesh,visa on arrival
 Montenegro,Barbados,90
-Montenegro,Belarus,30
+Montenegro,Belarus,visa required
 Montenegro,Belgium,90
 Montenegro,Belize,visa required
 Montenegro,Benin,e-visa
@@ -23330,7 +23330,7 @@ Montenegro,Czech Republic,90
 Montenegro,Denmark,90
 Montenegro,Djibouti,visa on arrival
 Montenegro,Dominica,21
-Montenegro,Dominican Republic,visa required
+Montenegro,Dominican Republic,visa free
 Montenegro,Ecuador,90
 Montenegro,Egypt,visa on arrival
 Montenegro,El Salvador,e-visa
@@ -23348,7 +23348,7 @@ Montenegro,Georgia,360
 Montenegro,Germany,90
 Montenegro,Ghana,e-visa
 Montenegro,Greece,90
-Montenegro,Grenada,visa free
+Montenegro,Grenada,visa on arrival
 Montenegro,Guatemala,visa required
 Montenegro,Guinea,e-visa
 Montenegro,Guinea-Bissau,visa on arrival
@@ -23465,7 +23465,7 @@ Montenegro,Trinidad and Tobago,90
 Montenegro,Tunisia,90
 Montenegro,Turkmenistan,visa required
 Montenegro,Tuvalu,visa on arrival
-Montenegro,Turkey,90
+Montenegro,Turkey,visa required
 Montenegro,Uganda,e-visa
 Montenegro,Ukraine,90
 Montenegro,United Arab Emirates,90
@@ -23710,7 +23710,7 @@ Mozambique,Burundi,visa on arrival
 Mozambique,Cambodia,visa on arrival
 Mozambique,Cameroon,e-visa
 Mozambique,Canada,visa required
-Mozambique,Cape Verde,visa on arrival
+Mozambique,Cape Verde,30
 Mozambique,Central African Republic,visa required
 Mozambique,Chad,e-visa
 Mozambique,Chile,e-visa
@@ -25645,7 +25645,7 @@ Nigeria,Switzerland,visa required
 Nigeria,Syria,e-visa
 Nigeria,Taiwan,visa required
 Nigeria,Tajikistan,e-visa
-Nigeria,Tanzania,e-visa
+Nigeria,Tanzania,visa on arrival
 Nigeria,Thailand,e-visa
 Nigeria,Timor-Leste,visa on arrival
 Nigeria,Togo,30
@@ -25843,7 +25843,7 @@ North Korea,Sweden,visa required
 North Korea,Switzerland,visa required
 North Korea,Syria,e-visa
 North Korea,Taiwan,visa required
-North Korea,Tajikistan,e-visa
+North Korea,Tajikistan,visa free
 North Korea,Tanzania,visa on arrival
 North Korea,Thailand,e-visa
 North Korea,Timor-Leste,visa on arrival
@@ -25935,7 +25935,7 @@ North Macedonia,Georgia,90
 North Macedonia,Germany,90
 North Macedonia,Ghana,e-visa
 North Macedonia,Greece,90
-North Macedonia,Grenada,visa free
+North Macedonia,Grenada,visa on arrival
 North Macedonia,Guatemala,90
 North Macedonia,Guinea,e-visa
 North Macedonia,Guinea-Bissau,visa on arrival
@@ -26020,7 +26020,7 @@ North Macedonia,Saint Lucia,visa required
 North Macedonia,Samoa,visa on arrival
 North Macedonia,San Marino,90
 North Macedonia,Sao Tome and Principe,e-visa
-North Macedonia,Saudi Arabia,visa required
+North Macedonia,Saudi Arabia,visa on arrival
 North Macedonia,Senegal,visa required
 North Macedonia,Serbia,90
 North Macedonia,Seychelles,90
@@ -26608,7 +26608,7 @@ Pakistan,Peru,visa required
 Pakistan,Philippines,visa required
 Pakistan,Poland,visa required
 Pakistan,Portugal,visa required
-Pakistan,Qatar,e-visa
+Pakistan,Qatar,visa on arrival
 Pakistan,Romania,visa required
 Pakistan,Russia,visa required
 Pakistan,Rwanda,30
@@ -28970,7 +28970,7 @@ Russia,Micronesia,30
 Russia,Moldova,90
 Russia,Monaco,visa required
 Russia,Mongolia,30
-Russia,Montenegro,30
+Russia,Montenegro,visa required
 Russia,Morocco,90
 Russia,Mozambique,e-visa
 Russia,Myanmar,30
@@ -30363,7 +30363,7 @@ Saudi Arabia,Micronesia,30
 Saudi Arabia,Moldova,e-visa
 Saudi Arabia,Monaco,visa required
 Saudi Arabia,Mongolia,e-visa
-Saudi Arabia,Montenegro,90
+Saudi Arabia,Montenegro,visa required
 Saudi Arabia,Morocco,90
 Saudi Arabia,Mozambique,e-visa
 Saudi Arabia,Myanmar,e-visa
@@ -30620,7 +30620,7 @@ Senegal,Switzerland,visa required
 Senegal,Syria,e-visa
 Senegal,Taiwan,visa required
 Senegal,Tajikistan,e-visa
-Senegal,Tanzania,90
+Senegal,Tanzania,visa on arrival
 Senegal,Thailand,e-visa
 Senegal,Timor-Leste,visa on arrival
 Senegal,Togo,30
@@ -30765,7 +30765,7 @@ Serbia,Montenegro,90
 Serbia,Morocco,visa required
 Serbia,Mozambique,visa on arrival
 Serbia,Myanmar,e-visa
-Serbia,Namibia,e-visa
+Serbia,Namibia,visa on arrival
 Serbia,Nauru,visa required
 Serbia,Nepal,visa on arrival
 Serbia,Netherlands,90
@@ -30796,7 +30796,7 @@ Serbia,Saint Lucia,visa required
 Serbia,Samoa,visa on arrival
 Serbia,San Marino,90
 Serbia,Sao Tome and Principe,e-visa
-Serbia,Saudi Arabia,e-visa
+Serbia,Saudi Arabia,visa on arrival
 Serbia,Senegal,visa required
 Serbia,Serbia,-1
 Serbia,Seychelles,90
@@ -30820,7 +30820,7 @@ Serbia,Syria,e-visa
 Serbia,Taiwan,visa required
 Serbia,Tajikistan,30
 Serbia,Tanzania,visa on arrival
-Serbia,Thailand,e-visa
+Serbia,Thailand,visa on arrival
 Serbia,Timor-Leste,visa on arrival
 Serbia,Togo,e-visa
 Serbia,Tonga,visa required
@@ -32267,7 +32267,7 @@ South Africa,Burundi,visa on arrival
 South Africa,Cambodia,visa on arrival
 South Africa,Cameroon,e-visa
 South Africa,Canada,visa required
-South Africa,Cape Verde,visa on arrival
+South Africa,Cape Verde,30
 South Africa,Central African Republic,visa required
 South Africa,Chad,e-visa
 South Africa,Chile,90
@@ -34691,7 +34691,7 @@ Tajikistan,Georgia,360
 Tajikistan,Germany,visa required
 Tajikistan,Ghana,e-visa
 Tajikistan,Greece,visa required
-Tajikistan,Grenada,visa free
+Tajikistan,Grenada,visa on arrival
 Tajikistan,Guatemala,visa required
 Tajikistan,Guinea,e-visa
 Tajikistan,Guinea-Bissau,visa on arrival
@@ -35144,7 +35144,7 @@ Thailand,Morocco,e-visa
 Thailand,Mozambique,visa on arrival
 Thailand,Myanmar,14
 Thailand,Namibia,visa on arrival
-Thailand,Nauru,visa required
+Thailand,Nauru,visa on arrival
 Thailand,Nepal,visa on arrival
 Thailand,Netherlands,visa required
 Thailand,New Zealand,visa required
@@ -35252,7 +35252,7 @@ Timor-Leste,Burundi,visa on arrival
 Timor-Leste,Cambodia,visa on arrival
 Timor-Leste,Cameroon,e-visa
 Timor-Leste,Canada,visa required
-Timor-Leste,Cape Verde,visa on arrival
+Timor-Leste,Cape Verde,30
 Timor-Leste,Central African Republic,visa required
 Timor-Leste,Chad,e-visa
 Timor-Leste,Chile,e-visa
@@ -36269,7 +36269,7 @@ Turkey,Dominican Republic,visa free
 Turkey,Ecuador,90
 Turkey,Egypt,visa on arrival
 Turkey,El Salvador,180
-Turkey,Equatorial Guinea,90
+Turkey,Equatorial Guinea,e-visa
 Turkey,Eritrea,visa required
 Turkey,Estonia,visa required
 Turkey,Swaziland,30
@@ -36333,7 +36333,7 @@ Turkey,Micronesia,30
 Turkey,Moldova,90
 Turkey,Monaco,visa required
 Turkey,Mongolia,30
-Turkey,Montenegro,30
+Turkey,Montenegro,visa required
 Turkey,Morocco,90
 Turkey,Mozambique,visa on arrival
 Turkey,Myanmar,e-visa
@@ -36482,7 +36482,7 @@ Turkmenistan,Georgia,360
 Turkmenistan,Germany,visa required
 Turkmenistan,Ghana,e-visa
 Turkmenistan,Greece,visa required
-Turkmenistan,Grenada,visa free
+Turkmenistan,Grenada,visa on arrival
 Turkmenistan,Guatemala,visa required
 Turkmenistan,Guinea,e-visa
 Turkmenistan,Guinea-Bissau,visa on arrival
@@ -37348,7 +37348,7 @@ United Arab Emirates,Pakistan,90
 United Arab Emirates,Palau,visa on arrival
 United Arab Emirates,Palestine,visa free
 United Arab Emirates,Panama,90
-United Arab Emirates,Papua New Guinea,visa on arrival
+United Arab Emirates,Papua New Guinea,visa free
 United Arab Emirates,Paraguay,90
 United Arab Emirates,Peru,90
 United Arab Emirates,Philippines,30
@@ -37371,7 +37371,7 @@ United Arab Emirates,Sierra Leone,visa on arrival
 United Arab Emirates,Singapore,visa free
 United Arab Emirates,Slovakia,90
 United Arab Emirates,Slovenia,90
-United Arab Emirates,Solomon Islands,90
+United Arab Emirates,Solomon Islands,visa on arrival
 United Arab Emirates,Somalia,e-visa
 United Arab Emirates,South Africa,90
 United Arab Emirates,South Korea,90
@@ -37483,7 +37483,7 @@ United Kingdom,Guinea,e-visa
 United Kingdom,Guinea-Bissau,visa on arrival
 United Kingdom,Guyana,90
 United Kingdom,Haiti,90
-United Kingdom,Honduras,visa required
+United Kingdom,Honduras,90
 United Kingdom,Hong Kong,180
 United Kingdom,Hungary,90
 United Kingdom,Iceland,90
@@ -38074,7 +38074,7 @@ Uzbekistan,Georgia,360
 Uzbekistan,Germany,visa required
 Uzbekistan,Ghana,e-visa
 Uzbekistan,Greece,visa required
-Uzbekistan,Grenada,visa free
+Uzbekistan,Grenada,visa on arrival
 Uzbekistan,Guatemala,visa required
 Uzbekistan,Guinea,e-visa
 Uzbekistan,Guinea-Bissau,visa on arrival
